@@ -1,21 +1,7 @@
-# Next.js template
+# Agent Fit
 
-This is a Next.js template with shadcn/ui.
+## Superuser seed
 
-## Adding components
+Run the Prisma seed to create the initial Better Auth user. By default, it uses `superuser@example.com` and the password `superuser`. You can set `SUPERUSER_EMAIL` and `SUPERUSER_PASSWORD` to use different values. The seed does not create another account if the email already exists.
 
-To add components to your app, run the following command:
-
-```bash
-npx shadcn@latest add button
-```
-
-This will place the ui components in the `components` directory.
-
-## Using components
-
-To use the components in your app, import them as follows:
-
-```tsx
-import { Button } from "@/components/ui/button";
-```
+`pnpm prisma db seed`
