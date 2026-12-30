@@ -17,6 +17,7 @@ export const metadata: Metadata = {
     apple: [{ url: "/apple-touch-icon.png", sizes: "180x180" }],
   },
   manifest: "/site.webmanifest",
+  verification: { google: "s-niBLBxT7VuOgTDHG5F4jGwwc3JQFKY2XAZKKl45so" },
 }
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-sans" })
