@@ -113,6 +113,15 @@ export function LoginForm() {
         type="button"
         variant="outline"
         className="w-full"
+        onClick={() => signInSocial("google")}
+      >
+        {t("google")}
+      </Button>
+
+      <Button
+        type="button"
+        variant="outline"
+        className="w-full"
         onClick={() => signInSocial("github")}
       >
         {t("github")}
