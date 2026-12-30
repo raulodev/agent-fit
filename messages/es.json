@@ -1,4 +1,43 @@
 {
+  "landing": {
+    "metadata": {
+      "title": "Agent Fit | Rutinas con inteligencia artificial",
+      "description": "Chatea con una IA que arma rutinas de ejercicio según los equipos y pesos de tu gimnasio."
+    },
+    "nav": {
+      "login": "Iniciar sesión",
+      "register": "Crear cuenta"
+    },
+    "hero": {
+      "badge": "Entrenamiento personalizado",
+      "title": "Rutinas de gimnasio hechas para ti",
+      "description": "Cuéntale a la IA qué equipos y pesos tienes en tu gimnasio. Te propone rutinas claras y adaptadas a tu objetivo.",
+      "cta": "Empezar ahora",
+      "secondary": "Ya tengo cuenta"
+    },
+    "features": {
+      "title": "Cómo funciona",
+      "items": {
+        "equipment": {
+          "title": "Usa lo que hay",
+          "description": "Indica los equipos y pesos disponibles. La rutina se adapta a lo que tienes."
+        },
+        "goal": {
+          "title": "Según tu objetivo",
+          "description": "Fuerza, hipertrofia o resistencia. Ajusta la rutina a lo que buscas."
+        },
+        "chat": {
+          "title": "Pregunta cuando quieras",
+          "description": "Aclara dudas, cambia ejercicios o pide ajustes en el mismo chat."
+        }
+      }
+    },
+    "footer": {
+      "rights": "Agent Fit",
+      "terms": "Términos",
+      "privacy": "Privacidad"
+    }
+  },
   "login": {
     "title": "Iniciar sesión",
     "description": "Ingresa con tu email y contraseña.",
