@@ -1,1 +1,21 @@
-{}
+{
+  "login": {
+    "title": "Iniciar sesión",
+    "description": "Ingresa con tu email y contraseña.",
+    "noAccount": "¿No tienes una cuenta?",
+    "register": "Regístrate",
+    "submitting": "Ingresando...",
+    "submit": "Iniciar sesión",
+    "fields": {
+      "email": "Correo",
+      "password": "Contraseña"
+    },
+    "validation": {
+      "invalidCredentials": "Correo o contraseña incorrectos.",
+      "emailRequired": "Ingresa tu correo.",
+      "emailInvalid": "Ingresa un correo válido.",
+      "passwordRequired": "Ingresa tu contraseña.",
+      "missingFields": "Ingresa tu correo y contraseña."
+    }
+  }
+}
