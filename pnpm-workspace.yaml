@@ -1,4 +1,5 @@
 packages: []
+nodeLinker: hoisted
 
 allowBuilds:
   sharp: true
