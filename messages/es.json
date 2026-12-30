@@ -20,5 +20,122 @@
       "passwordRequired": "Ingresa tu contraseña.",
       "missingFields": "Ingresa tu correo y contraseña."
     }
+  },
+  "privacy": {
+    "metadata": {
+      "title": "Política de privacidad | Agent Fit",
+      "description": "Qué datos usa Agent Fit, para qué y con quién se comparten."
+    },
+    "title": "Política de privacidad de Agent Fit",
+    "updated": "Última actualización: {date}",
+    "sections": {
+      "data": {
+        "title": "Datos que recopilamos",
+        "points": [
+          "Datos de cuenta: nombre, correo y, si inicias sesión con un proveedor externo, tu foto de perfil. Las contraseñas se guardan cifradas con hash.",
+          "Datos de sesión: cookies necesarias para mantenerte autenticado, dirección IP y tipo de navegador.",
+          "Mensajes del chat y rutinas generadas. Pueden incluir datos que escribas sobre tu cuerpo, objetivos, lesiones o salud."
+        ]
+      },
+      "usage": {
+        "title": "Para qué los usamos",
+        "points": [
+          "Para autenticarte, responder en el chat y crear rutinas según los equipos y pesos de tu gimnasio.",
+          "Para proteger el servicio y corregir errores.",
+          "No vendemos tus datos ni los usamos para publicidad."
+        ]
+      },
+      "sharing": {
+        "title": "Con quién los compartimos",
+        "points": [
+          "Tus mensajes se envían a {provider} para generar las respuestas.",
+          "La app y la base de datos se alojan en {hosting}.",
+          "Solo compartimos datos adicionales si la ley lo exige."
+        ]
+      },
+      "rights": {
+        "title": "Conservación y tus derechos",
+        "points": [
+          "Conservamos tus datos mientras tu cuenta esté activa.",
+          "Puedes pedir acceso, corrección o eliminación de tus datos y tu cuenta escribiendo a {contact}."
+        ]
+      },
+      "health": {
+        "title": "Salud y seguridad",
+        "points": [
+          "Las rutinas son orientativas y no sustituyen el consejo de un médico o entrenador.",
+          "La conexión con la app usa HTTPS y el acceso a los datos está restringido. Ningún sistema es totalmente seguro.",
+          "Si esta política cambia, actualizaremos la fecha de esta página."
+        ]
+      }
+    }
+  },
+  "terms": {
+    "metadata": {
+      "title": "Condiciones del servicio | Agent Fit",
+      "description": "Reglas de uso de Agent Fit."
+    },
+    "title": "Condiciones del servicio de Agent Fit",
+    "updated": "Última actualización: {date}",
+    "alsoSee": "Consulta también la",
+    "privacyLink": "política de privacidad",
+    "sections": {
+      "acceptance": {
+        "title": "Aceptación",
+        "paragraphs": [
+          "Al crear una cuenta o usar Agent Fit aceptas estas condiciones. Si no estás de acuerdo, no uses el servicio."
+        ]
+      },
+      "what": {
+        "title": "Qué es Agent Fit",
+        "paragraphs": [
+          "Un chat con inteligencia artificial que propone rutinas de ejercicio según los equipos y pesos disponibles en tu gimnasio."
+        ]
+      },
+      "account": {
+        "title": "Tu cuenta",
+        "paragraphs": [
+          "Debes tener al menos {age} años, dar datos verdaderos y proteger tu acceso. Eres responsable de la actividad de tu cuenta."
+        ]
+      },
+      "health": {
+        "title": "Aviso de salud",
+        "paragraphs": [
+          "Las respuestas no son consejo médico ni sustituyen a un entrenador. La IA puede equivocarse o proponer ejercicios que no son adecuados para ti.",
+          "Consulta a un profesional antes de entrenar, sobre todo si tienes lesiones, una enfermedad o estás embarazada. Detente y busca atención si sientes dolor, mareo o falta de aire inusual."
+        ]
+      },
+      "use": {
+        "title": "Uso permitido",
+        "paragraphs": [
+          "No puedes usar el servicio para fines ilegales, intentar acceder a cuentas o sistemas ajenos, sobrecargarlo, automatizar peticiones sin permiso ni manipular el chat para generar contenido dañino."
+        ]
+      },
+      "content": {
+        "title": "Contenido",
+        "paragraphs": [
+          "Conservas los derechos sobre lo que escribes y nos permites procesarlo para prestar el servicio. Puedes usar tus rutinas para tu entrenamiento personal. El código, diseño y marca de Agent Fit siguen siendo de sus titulares."
+        ]
+      },
+      "availability": {
+        "title": "Disponibilidad y suspensión",
+        "paragraphs": [
+          "Podemos cambiar o interrumpir funciones, y suspender cuentas que incumplan estas condiciones. Puedes dejar de usar el servicio y pedir que eliminemos tu cuenta cuando quieras."
+        ]
+      },
+      "liability": {
+        "title": "Responsabilidad",
+        "paragraphs": [
+          "El servicio se ofrece tal como está, sin garantía de resultados. En la medida que la ley lo permita, no respondemos por daños indirectos ni por los derivados de seguir las rutinas. Nada de esto limita derechos que la ley no permite limitar."
+        ]
+      },
+      "changes": {
+        "title": "Cambios, ley aplicable y contacto",
+        "paragraphs": [
+          "Si cambiamos estas condiciones, actualizaremos la fecha y avisaremos de los cambios importantes.",
+          "Se aplican las leyes de {jurisdiction}, sin perjuicio de tus derechos como consumidor. Dudas: {contact}."
+        ]
+      }
+    }
   }
 }
