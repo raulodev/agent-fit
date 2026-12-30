@@ -3,7 +3,7 @@ import type { NextRequest } from "next/server"
 import { auth } from "@/lib/auth"
 import { headers } from "next/headers"
 
-const PUBLIC_PATHS = ["/login", "/register"]
+const PUBLIC_PATHS = ["/login", "/register", "/terms", "/privacy"]
 
 export async function proxy(req: NextRequest) {
   const session = await auth.api.getSession({
