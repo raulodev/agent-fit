@@ -6,6 +6,8 @@
     "register": "Regístrate",
     "submitting": "Ingresando...",
     "submit": "Iniciar sesión",
+    "github": "Continuar con GitHub",
+    "or": "o",
     "fields": {
       "email": "Correo",
       "password": "Contraseña"

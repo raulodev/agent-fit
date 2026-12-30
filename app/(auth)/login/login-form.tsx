@@ -8,6 +8,7 @@ import { z } from "zod"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { Label } from "@/components/ui/label"
+import { signInSocial } from "@/lib/auth-client"
 import { signIn } from "./actions"
 
 type LoginValues = {
@@ -100,6 +101,21 @@ export function LoginForm() {
 
       <Button type="submit" className="w-full" disabled={pending}>
         {pending ? t("submitting") : t("submit")}
+      </Button>
+
+      <div className="flex items-center gap-2 text-sm text-muted-foreground">
+        <span className="h-px flex-1 bg-border" />
+        {t("or")}
+        <span className="h-px flex-1 bg-border" />
+      </div>
+
+      <Button
+        type="button"
+        variant="outline"
+        className="w-full"
+        onClick={() => signInSocial("github")}
+      >
+        {t("github")}
       </Button>
     </form>
   )
