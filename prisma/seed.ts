@@ -9,15 +9,23 @@ const pool = new Pool({ connectionString })
 const adapter = new PrismaPg(pool)
 const prisma = new PrismaClient({ adapter })
 async function main() {
-  console.log("Creating superuser")
-
   const email = process.env.SUPERUSER_EMAIL || "superuser@example.com"
   const password = process.env.SUPERUSER_PASSWORD || "superuser"
   const existingUser = await prisma.user.findUnique({ where: { email } })
 
   if (!existingUser) {
-    await auth.api.signUpEmail({
-      body: { name: "Superuser", email, password },
+    await auth.api.createUser({
+      body: {
+        email,
+        password,
+        name: "Superuser",
+        role: "admin",
+      },
+    })
+  } else {
+    await prisma.user.update({
+      where: { id: existingUser.id },
+      data: { role: "admin" },
     })
   }
 }
